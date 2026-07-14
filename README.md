@@ -13,6 +13,15 @@ Portable Codex lifecycle-hook optimization for GPT-5.6-class agent tasks. It pac
 
 It does not change model weights, lower reasoning effort, submit paid work, alter system proxy settings, or publish external content on its own.
 
+## GitHub
+
+Repository: <https://github.com/30626432-ctrl/gpt56-codex-optimization-skill>
+
+```bash
+git clone https://github.com/30626432-ctrl/gpt56-codex-optimization-skill.git
+cd gpt56-codex-optimization-skill
+```
+
 ## Install
 
 Copy this repository to a local skill directory, then run:
